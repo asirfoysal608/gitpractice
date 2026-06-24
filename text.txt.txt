@@ -1,3 +1,4 @@
 Hello GIT
 THIS IS 1ST LINE
 this is the feature-1
+NEW LINE ADDED
